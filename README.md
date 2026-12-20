@@ -1,5 +1,7 @@
 ## 📚 Arhivă Oficială / Official Archive & DOI
 
+> **How to read this work:** The documents are the showcase of the architecture. The technical proof lies in the separate code files, verified by running them — not in copying from the document.
+
 Acest proiect are o arhivă academică oficială înregistrată pe Zenodo, fișierele și documentația completă fiind conservate sub un cod DOI internațional.
 
 * **DOI:** `10.5281/zenodo.22165235`
